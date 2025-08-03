@@ -1,0 +1,89 @@
+.dashboard-container-flex {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+  align-items: flex-start;
+}
+
+.left-panel {
+  flex: 2;
+}
+
+.right-panel {
+  flex: 1;
+  border-left: 2px solid #ccc;
+  padding-left: 20px;
+}
+
+.claim-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.claim-table th,
+.claim-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  height: 60px;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.action-buttons button {
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+}
+
+.action-buttons button:hover {
+  background-color: #dcdcdc;
+}
+
+.comment-block {
+  margin-top: 8px;
+}
+
+.reviewed-employee {
+  margin-bottom: 20px;
+  border-bottom: 1px dashed #ccc;
+  padding-bottom: 10px;
+}
+
+.reviewed-employee h4 {
+  cursor: pointer;
+  color: #0055aa;
+  margin-bottom: 6px;
+}
+
+.reviewed-employee ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.reviewed-employee li {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}

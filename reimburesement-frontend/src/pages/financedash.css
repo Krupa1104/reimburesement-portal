@@ -1,0 +1,67 @@
+.finance-topbar {
+  display: flex;
+  background-color: #e5e7eb;
+  padding: 0.75rem 1rem;
+  gap: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.finance-topbar button {
+  background-color: #0a2c56;
+  color: white;
+  padding: 8px 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.finance-topbar button:hover {
+  background-color: #123e6e;
+}
+
+.finance-actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.finance-actions button {
+  background-color: #0a2c56;
+  color: white;
+  padding: 10px 20px;
+  font-weight: 500;
+  border-radius: 6px;
+  border: none;
+}
+
+.finance-actions button:hover {
+  background-color: #123e6e;
+}
+
+.finance-topbar button.active {
+  background-color: #123e6e;
+}
+
+.finance-actions-button {
+  background-color: #0a2c56;
+  color: white;
+  padding: 10px 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.finance-actions-button:hover {
+  background-color: #123e6e;
+}
+
+.finance-topbar button.active {
+  background-color: #123e6e;
+}
+

@@ -1,0 +1,66 @@
+.claim-history {
+  padding: 20px;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.claim-history h2 {
+  margin-bottom: 15px;
+  color: #003366;
+}
+
+.table-wrapper {
+  width: 100%;
+  max-height: 400px; 
+  overflow-y: auto; 
+  overflow-x: auto; 
+  border: 1px solid #ccc; 
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+  word-wrap: break-word;
+  max-width: 200px;
+}
+
+th {
+  background-color: #003366;
+  color: white;
+}
+
+td ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+td li {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.claim-history {
+  padding: 20px;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.claim-history table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+td {
+  color: #000; 
+}
+

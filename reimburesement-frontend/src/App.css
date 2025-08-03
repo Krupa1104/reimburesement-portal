@@ -1,0 +1,52 @@
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+
+.main-layout {
+  display: flex;
+  align-items: stretch; 
+  flex-grow: 1;
+  min-height: 100vh;     
+}
+
+
+.content {
+  flex-grow: 1;
+  padding: 2rem;
+  background-color: #ffffff;
+  color: #000000;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+
+.submit-claim {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 2rem;
+  border-radius: 8px;
+  
+}
+
+.icon-sidebar {
+  width: 60px;
+  background-color: #002b5b;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+  box-sizing: border-box;
+}

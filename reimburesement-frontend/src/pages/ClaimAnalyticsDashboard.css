@@ -1,0 +1,108 @@
+.cad-container {
+  padding: 1.5rem;
+}
+
+.cad-generated-at {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.cad-error {
+  color: #f44336;
+  font-weight: 600;
+}
+
+
+.cad-totals-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.cad-total-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border: 2px solid #ccc;
+  border-radius: 16px;
+  font-size: 0.9rem;
+  background: #fff;
+}
+
+.cad-total-pill.cad-all {
+  border-color: #000;
+  font-weight: 700;
+}
+
+.cad-color-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.cad-buckets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.cad-bucket-card {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+}
+
+.cad-bucket-card h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.cad-bucket-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cad-bucket-card li {
+  font-size: 0.9rem;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cad-empty {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+
+.cad-chart-card {
+  margin-bottom: 2rem;
+}
+
+.cad-chart-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.cad-slide-down {
+  animation: slideDown 0.5s ease forwards;
+}
+
+@keyframes slideDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.cad-loading {
+  font-size: 1.2rem;
+  color: #555;
+}

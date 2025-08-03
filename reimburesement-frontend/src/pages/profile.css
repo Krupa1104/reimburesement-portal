@@ -1,0 +1,110 @@
+.profile-page {
+  padding: 2rem;
+  background-color: #ffffff;
+  color: #000;
+}
+
+.profile-section {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.profile-pic-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  margin-bottom: 1rem;
+}
+
+.profile-info {
+  font-size: 1.1rem;
+}
+
+.change-password {
+  background-color: #f2f2f2;
+  padding: 1rem;
+  border-radius: 8px;
+  max-width: 400px;
+}
+
+.change-password input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.change-password button {
+  padding: 0.5rem 1rem;
+  background-color: #002b5b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.change-password button:hover {
+  background-color: #004080;
+}
+
+.profile-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background: #f7f7f7;
+}
+
+.profile-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile-card h2 {
+  margin-bottom: 1rem;
+  color: #002b5b;
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 1rem 0;
+  border: 2px solid #002b5b;
+}
+
+.profile-card input {
+  display: block;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.profile-card button {
+  margin-top: 1rem;
+  width: 100%;
+  background: #002b5b;
+  color: white;
+}
+
+.message {
+  margin-top: 1rem;
+  color: green;
+  font-weight: bold;
+}

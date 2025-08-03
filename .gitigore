@@ -1,0 +1,15 @@
+# === Global Git Ignore for full project ===
+
+# Backend (Python)
+reimbursement-backend/venv/
+reimbursement-backend/__pycache__/
+reimbursement-backend/*.pyc
+
+# Frontend (Node/Vite)
+reimbursement-frontend/node_modules/
+reimbursement-frontend/dist/
+reimbursement-frontend/.DS_Store
+
+# System
+.DS_Store
+Thumbs.db

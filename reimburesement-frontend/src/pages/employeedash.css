@@ -1,0 +1,29 @@
+.employee-dash-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.employee-topbar {
+  display: flex;
+  gap: 2rem;
+  background-color: #eaeaea;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.employee-topbar a {
+  color: #002b5b;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+.employee-topbar a:hover {
+  background-color: #d0d0d0;
+}
+
+.employee-content {
+  padding: 2rem;
+}

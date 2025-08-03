@@ -1,0 +1,45 @@
+.home-container {
+font-family: Arial, sans-serif;
+}
+
+.navbar {
+background-color: #1e1e2f;
+padding: 1rem 2rem;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+color: white;
+font-size: 1.5rem;
+}
+
+.nav-links .btn {
+background-color: #0b72f1;
+color: white;
+padding: 0.5rem 1rem;
+margin-left: 1rem;
+border: none;
+border-radius: 5px;
+text-decoration: none;
+}
+
+.nav-links .btn:hover {
+background-color: #094ec1;
+}
+
+.home-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3rem;
+  padding: 0 1rem;
+}
+
+.home-image {
+width: 100%;
+max-width: 1200px;
+border-radius: 10px;
+box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}

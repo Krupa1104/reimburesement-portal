@@ -1,0 +1,166 @@
+.submit-claim {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.form-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.form-header h2 {
+  font-size: 1.5rem;
+  color: #002b5b;
+}
+
+.button-row,
+.buttons-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.button-row button,
+.buttons-row button {
+  background-color: #3366cc;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.button-row button:hover,
+.buttons-row button:hover {
+  background-color: #0047a3;
+}
+
+.claim-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-full {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.claim-form label {
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.claim-form input,
+.claim-form select,
+.claim-form textarea {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  resize: vertical;
+  height: 80px;
+}
+
+.file-box {
+  border: 2px dashed #ccc;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 6px;
+  background-color: #fafafa;
+}
+
+.file-box p {
+  color: #777;
+  margin-top: 0.5rem;
+}
+
+
+.preview-claims {
+  margin-top: 2rem;
+}
+
+.claim-preview {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.claim-preview summary {
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.claim-horizontal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.claim-horizontal p {
+  margin: 0;
+  min-width: 180px;
+  color: #000;
+}
+
+.preview-buttons {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.preview-buttons button {
+  background-color: #002b5b;
+  color: white;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.preview-buttons button:hover {
+  background-color: #004080;
+}
+
+.preview-claims > div:last-child {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.preview-claims > div:last-child button {
+  background-color: #3366cc;
+  padding: 0.7rem 1.2rem;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.preview-claims > div:last-child button:hover {
+  background-color: #0047a3;
+}

@@ -1,0 +1,58 @@
+.progress-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px; 
+  margin-top: 8px;
+  flex-wrap: nowrap; 
+}
+
+.progress-step {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #e2e8f0;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  text-align: center;
+  padding: 3px;
+  border: 2px solid #cbd5e1;
+  transition: 0.3s ease;
+}
+
+.circle.completed {
+  background-color: #38a169;
+  color: white;
+  border-color: #2f855a;
+}
+
+.circle.rejected {
+  background-color: #e53e3e;
+  color: white;
+  border-color: #c53030;
+}
+
+.line {
+  height: 2.5px;
+  width: 22px;
+  background-color: #cbd5e1;
+  margin: 0 3px;
+  transition: 0.3s ease;
+}
+
+.line-complete {
+  background-color: #38a169;
+}
+
+.line-rejected {
+  background-color: #e53e3e;
+}
